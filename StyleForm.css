@@ -1,0 +1,68 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+body{
+    height: 100vh;
+    background-image: linear-gradient(to Bottom,darkblue , black);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.Frrom{
+    height: 50%;
+    width: 400px;
+    border-radius: 30px;
+    display: flex;
+    justify-content: center;
+}
+form{
+    background-color: rgba(255, 255, 255, 0.1) ;
+    color: #f6f3f3;
+    width: 100%;
+    border-radius: 20px;
+    text-align:center;
+    font-size: 22px;
+}
+form h2{
+    padding: 10px;
+    text-align: center;
+}
+form input{
+    border-radius: 20px;
+    border: none;
+    font-size: 18px;
+    background-color: rgba(255, 255, 255, 0.2) ;
+    color: white;
+    display: block;
+    margin: 0 auto;
+    padding: 8px 9px;
+    width: 60%;
+}
+input:focus {
+  outline: none;
+}
+form span a {
+    color: white;
+    text-decoration: none;
+}
+form button{
+    display: block;
+    width: 64%;
+    margin: 0 auto;
+    padding: 4px;
+    padding: 8px 9px;
+    border-radius: 25px;
+    font-size: 19px;
+    border: none;
+    cursor: pointer;
+    justify-content: center;
+}
+form a{
+    text-decoration: none;
+    color: white;
+}
+form a:hover{
+    background-color: rgba(255, 255, 255, 0.1);
+    border-radius: 15px;
+}
